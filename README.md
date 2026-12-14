@@ -48,6 +48,7 @@ Maintained by [Korra Academy](https://korra.academy/) — the team behind **[Kor
 | CCNA | 10–16 weeks | Labs matter more than videos (Packet Tracer is free) |
 | Linux+ | 8–12 weeks | Live in a Linux VM daily; the exam rewards muscle memory |
 | CySA+ | 8–12 weeks | Blue-team analyst cert; log reading and triage, not theory |
+| eJPT | 6–10 weeks | Hands-on pentest exam in a live lab; practise on legal targets, not flashcards |
 | AZ-900 / AWS CP | 2–4 weeks | Fundamentals; fine as a first-ever cert for cloud-curious |
 | AZ-104 / AWS SAA | 8–12 weeks | Do real console labs; question dumps teach you nothing |
 | CISSP | 12–20 weeks | Requires ~5 yrs paid experience for full status |
@@ -73,6 +74,16 @@ Rule of thumb: **1 hour of hands-on lab per hour of video/reading.** Certs witho
 **How to prepare:** build a small detection lab — one Linux VM shipping logs to a free SIEM (Wazuh or Security Onion), one deliberately noisy target. Generate traffic, scan it, break it, then find the evidence in the logs. Learn to read Nmap, Wireshark, and vulnerability-scanner output cold. Keep a notebook of every alert you investigated and what the answer turned out to be; that notebook is your interview portfolio too.
 
 **Worth knowing:** CySA+ is defensive — it's the blue-team counterpart to hands-on offensive certs like eJPT. If you want to pentest, go that way instead; if you want a SOC analyst or threat-hunting role, this is the one hiring managers recognise. Like Security+, it expires after three years unless you renew with continuing-education credits.
+
+## Cert profile: eJPT (Junior Penetration Tester)
+
+**Where it fits:** after Network+ and Security+ (or equivalent knowledge), if the offensive side of security is what you want. It's the entry-level, hands-on penetration testing certification from INE Security, and the red-team counterpart to CySA+ on the map above. You need to be comfortable with networking and the Linux command line first — without them the labs are guesswork.
+
+**What it actually tests:** whether you can carry out a basic penetration test, not whether you can describe one. The exam drops you into a lab network in your browser and asks questions you can only answer by doing the work — finding hosts, enumerating services, exploiting a weakness, moving to the next machine. It's open-book and runs over a long window rather than a two-hour sprint, so method and note-taking count for more than speed.
+
+**How to prepare:** practise on targets you're allowed to attack. Build a lab with a Kali Linux VM and deliberately vulnerable machines (Metasploitable, DVWA), and work through beginner rooms on TryHackMe or Hack The Box. Get fluent with Nmap, Metasploit, Burp Suite, and basic web attacks, and write up every machine as if for a client: what you found, how, and how to fix it. INE's own Penetration Testing Student learning path is the official preparation.
+
+**Worth knowing:** only ever test systems you own or have written permission to test — scanning or attacking anything else is illegal in most countries, including under the UK's Computer Misuse Act. eJPT proves practical skill but appears in far fewer job adverts than Security+, so most people hold both: Security+ gets past the HR filter, eJPT and your write-ups carry the technical interview. The usual next steps are PNPT or OSCP.
 
 ## How to study for any of them
 
